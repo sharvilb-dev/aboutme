@@ -16,3 +16,10 @@ I'm interested in F1 racing, where driving skill, team strategy and engineering 
 
 - **On track:** race strategy, overtakes and qualifying battles
 - **Under the hood:** aerodynamics, power units and race data
+
+## 🔭 Astronomy
+
+I'm interested in astronomy and learning about what's beyond our planet.
+
+- **In the sky:** the Moon, planets, stars and constellations
+- **Deep space:** nebulae, galaxies and black holes
